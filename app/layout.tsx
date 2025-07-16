@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "To-Do App",
   description: "A To-do App to track all your tasks in one place.",
+  icons: {
+    icon: "/favicon.ico", // Optional: can also include more sizes if needed
+    shortcut: "/favicon-32x32.png",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
